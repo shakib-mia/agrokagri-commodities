@@ -11,7 +11,8 @@
   --font-sans: "Montserrat Variable", Arial, sans-serif;
 }
 
-html { scroll-padding-top: 6rem; }
+html { scroll-padding-top: 6rem; scrollbar-width: none; -ms-overflow-style: none; }
+html::-webkit-scrollbar { display: none; }
 body { @apply bg-white font-sans text-ink antialiased; line-height: 1.7; }
 
 @layer components {

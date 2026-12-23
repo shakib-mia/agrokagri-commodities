@@ -56,8 +56,8 @@ function About() {
     return /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["Fragment"], {
         children: [
             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$components$2f$ui$2f$PageHero$2e$tsx__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["default"], {
-                title: "A Chittagong trader of Bangladesh’s produce",
-                intro: "Exporter, importer and trader of agricultural commodities.",
+                title: "A trading partner rooted in Chittagong",
+                intro: "Connecting Bangladesh’s agricultural resources with international business requirements.",
                 crumb: {
                     name: "About us",
                     href: "/about"
@@ -86,7 +86,7 @@ function About() {
                         children: [
                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("p", {
                                 className: "text-2xl font-semibold leading-snug",
-                                children: "AgroKagri Commodities is registered in Chittagong, Bangladesh, and trades a diverse range of agricultural products."
+                                children: "AgroKagri Commodities is a Bangladesh-based trading company focused on responsible sourcing, clear specifications and dependable buyer communication."
                             }, void 0, false, {
                                 fileName: "[project]/app/about/page.tsx",
                                 lineNumber: 27,
@@ -95,8 +95,8 @@ function About() {
                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("p", {
                                 className: "text-base text-muted",
                                 children: [
-                                    "Registered office: ",
-                                    __TURBOPACK__imported__module__$5b$project$5d2f$lib$2f$company$2e$ts__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["site"].registered
+                                    "Corporate office: ",
+                                    __TURBOPACK__imported__module__$5b$project$5d2f$lib$2f$company$2e$ts__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["site"].office
                                 ]
                             }, void 0, true, {
                                 fileName: "[project]/app/about/page.tsx",

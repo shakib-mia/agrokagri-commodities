@@ -1620,7 +1620,13 @@
 }
 
 html {
+  scrollbar-width: none;
+  -ms-overflow-style: none;
   scroll-padding-top: 6rem;
+}
+
+html::-webkit-scrollbar {
+  display: none;
 }
 
 body {
