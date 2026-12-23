@@ -18,6 +18,7 @@ export const nav = [
   { label: "Products", href: "/products" },
   { label: "Markets", href: "/markets" },
   { label: "Quality assurance", href: "/quality-assurance" },
+  { label: "Blog", href: "/blog" },
   { label: "Contact", href: "/contact" },
 ] as const;
 

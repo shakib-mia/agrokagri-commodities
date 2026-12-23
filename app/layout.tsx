@@ -9,7 +9,11 @@ import MotionEffects from "@/components/ui/MotionEffects";
 import { site } from "@/lib/company";
 import { jsonLd } from "@/lib/seo";
 
-export const metadata: Metadata = { metadataBase: new URL(site.url), title: site.name };
+export const metadata: Metadata = {
+  metadataBase: new URL(site.url),
+  title: site.name,
+  icons: { icon: "/favicon.ico" },
+};
 
 const ld = [
   { "@context": "https://schema.org", "@type": "Organization", name: site.name, url: site.url, logo: `${site.url}/logo.svg`, email: site.email, telephone: "+880312853561", sameAs: [site.facebook],

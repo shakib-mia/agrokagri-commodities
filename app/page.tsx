@@ -1,10 +1,12 @@
 import Link from "next/link";
+import BlogCard from "@/components/blog/BlogCard";
 import Cta from "@/components/sections/Cta";
 import Photo from "@/components/ui/Photo";
 import Image from "next/image";
 import WorldPlot from "@/components/markets/WorldPlot";
 import { ceo, commitments, recognition, site } from "@/lib/company";
 import { categories, products, productsIn } from "@/lib/products";
+import { blogPosts } from "@/lib/blog";
 import { regions } from "@/lib/markets";
 import { categoryImage, image } from "@/lib/images";
 import { meta } from "@/lib/seo";
@@ -141,6 +143,21 @@ export default function Home() {
             <h2 className="h3">Recognition</h2>
             <p className="mt-3 text-muted">Listed in our company profile: {recognition}.</p>
           </div>
+        </div>
+      </section>
+
+      <section className="band">
+        <div className="wrap">
+          <div className="flex flex-wrap items-end justify-between gap-4">
+            <div>
+              <p className="text-sm font-semibold text-muted">Guides and perspectives</p>
+              <h2 className="h2 mt-2">Insights for agricultural trade</h2>
+            </div>
+            <Link href="/blog" className="link">Explore all articles</Link>
+          </div>
+          <ul className="mt-10 grid gap-x-8 gap-y-12 md:grid-cols-2 lg:grid-cols-3">
+            {blogPosts.slice(0, 3).map((post) => <BlogCard key={post.slug} post={post} />)}
+          </ul>
         </div>
       </section>
 
