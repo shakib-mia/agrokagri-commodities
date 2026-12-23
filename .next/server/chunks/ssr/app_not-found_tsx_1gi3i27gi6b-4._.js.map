@@ -1,9 +1,0 @@
-{
-  "version": 3,
-  "sources": [],
-  "sections": [
-    {"offset": {"line": 0, "column": 39}, "map": {"version":3,"sources":["../../../../app/not-found.tsx"],"sourcesContent":["import Link from \"next/link\";\n\nexport default function NotFound() {\n  return (\n    <div className=\"wrap band\">\n      <h1 className=\"h1\">Page not found</h1>\n      <p className=\"lead mt-6\">This address does not match a page on our site.</p>\n      <Link href=\"/products\" className=\"btn btn-primary mt-8\">Browse products</Link>\n    </div>\n  );\n}\n"],"names":["NotFound","className","href"],"mappings":"gBAAA,EAAA,EAAA,CAAA,CAAA,wBAEe,SAASA,EACtB,MACE,CAAA,EAAA,EAAA,IAAA,EAAC,MAAA,CAAIC,UAAU,sBACb,CAAA,EAAA,EAAA,GAAA,EAAC,KAAA,CAAGA,UAAU,cAAK,mBACnB,CAAA,EAAA,EAAA,GAAA,EAAC,IAAA,CAAEA,UAAU,qBAAY,oDACzB,CAAA,EAAA,EAAA,GAAA,EAAC,EAAA,OAAI,CAAA,CAACC,KAAK,YAAYD,UAAU,gCAAuB,sBAG9D"}},
-    {"offset": {"line": 0, "column": 415}, "map": {"version":3,"sources":[],"names":[],"mappings":"A"}},
-    {"offset": {"line": 0, "column": 421}, "map": {"version":3,"sources":[],"names":[],"mappings":""}},
-    {"offset": {"line": 0, "column": 449}, "map": {"version":3,"sources":[],"names":[],"mappings":"A"}}]
-}
