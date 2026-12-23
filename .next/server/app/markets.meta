@@ -1,0 +1,33 @@
+{
+  "headers": {
+    "x-nextjs-stale-time": "300",
+    "x-nextjs-prerender": "1",
+    "x-next-cache-tags": "_N_T_/layout,_N_T_/markets/layout,_N_T_/markets/page,_N_T_/markets"
+  },
+  "segmentPaths": [
+    "/_tree",
+    "/markets/__PAGE__"
+  ],
+  "prefetchHints": {
+    "hints": 64,
+    "slots": {
+      "children": {
+        "hints": 96,
+        "slots": {
+          "children": {
+            "hints": 160,
+            "slots": null
+          }
+        }
+      }
+    }
+  },
+  "routeCache": {
+    "key": "/route-cache/APP_PAGE/2119ca96803295d5340aeca02c545d00ffb84249b877a3135ca39b2b1c960b0e/$/markets",
+    "owner": {
+      "kind": "APP_PAGE",
+      "sourceRoute": "/markets/page"
+    },
+    "isFallback": false
+  }
+}

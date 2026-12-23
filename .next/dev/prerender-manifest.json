@@ -1,0 +1,42 @@
+{
+  "version": 4,
+  "routes": {
+    "/products/fresh-potato": {},
+    "/products/fresh-vegetables": {},
+    "/products/fresh-fruits": {},
+    "/products/fresh-coconuts": {},
+    "/products/fresh-onion": {},
+    "/products/fresh-garlic": {},
+    "/products/fresh-ginger": {},
+    "/products/frozen-fishes": {},
+    "/products/betel-nuts": {},
+    "/products/peanuts": {},
+    "/products/raw-cashew-nuts": {},
+    "/products/yellow-maize": {},
+    "/products/dried-red-chilli": {},
+    "/products/dried-turmeric": {},
+    "/products/zedoary-roots": {},
+    "/products/coriander-seeds": {},
+    "/products/sesame-seeds": {},
+    "/products/black-seeds": {},
+    "/products/flax-seeds": {},
+    "/products/raw-jute": {},
+    "/products/jute-bags": {},
+    "/products/jute-yarn": {},
+    "/products/crushed-cow-bone": {},
+    "/products/omasum": {},
+    "/products/food-containers": {}
+  },
+  "dynamicRoutes": {
+    "/products/[slug]": {
+      "dataRoute": null,
+      "dataRouteRegex": null,
+      "fallback": false,
+      "fallbackRevalidate": false,
+      "fallbackSourceRoute": "/products/[slug]",
+      "routeRegex": "^\\/products\\/([^/]+?)(?:\\/)?$",
+      "allowHeader": []
+    }
+  },
+  "notFoundRoutes": []
+}

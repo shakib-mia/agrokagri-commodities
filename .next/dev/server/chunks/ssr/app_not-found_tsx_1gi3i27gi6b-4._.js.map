@@ -1,0 +1,6 @@
+{
+  "version": 3,
+  "sources": [],
+  "sections": [
+    {"offset": {"line": 3, "column": 0}, "map": {"version":3,"sources":["file:///home/shakib/Downloads/agrokagri-website/ak/app/not-found.tsx"],"sourcesContent":["import Link from \"next/link\";\n\nexport default function NotFound() {\n  return (\n    <div className=\"wrap band\">\n      <h1 className=\"h1\">Page not found</h1>\n      <p className=\"lead mt-6\">This address does not match a page on our site.</p>\n      <Link href=\"/products\" className=\"btn btn-primary mt-8\">Browse products</Link>\n    </div>\n  );\n}\n"],"names":["NotFound","className","href"],"mappings":";;;;;AAAA;;;AAEe,SAASA;IACtB,qBACE,8OAAC;QAAIC,WAAU;;0BACb,8OAAC;gBAAGA,WAAU;0BAAK;;;;;;0BACnB,8OAAC;gBAAEA,WAAU;0BAAY;;;;;;0BACzB,8OAAC,0LAAI;gBAACC,MAAK;gBAAYD,WAAU;0BAAuB;;;;;;;;;;;;AAG9D"}}]
+}

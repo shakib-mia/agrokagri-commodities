@@ -1,0 +1,30 @@
+{
+  "name": "agrokagri",
+  "private": true,
+  "scripts": {
+    "photos": "node scripts/fetch-photos.mjs",
+    "predev": "npm run photos",
+    "dev": "next dev",
+    "prebuild": "npm run photos",
+    "build": "next build",
+    "start": "next start"
+  },
+  "dependencies": {
+    "@fontsource-variable/montserrat": "^5.3.1",
+    "aos": "^2.3.4",
+    "lenis": "^1.3.32",
+    "lucide-react": "^1.95.0",
+    "next": "^16.5.3",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1"
+  },
+  "devDependencies": {
+    "@tailwindcss/postcss": "^4.3.5",
+    "@types/aos": "^3.0.8",
+    "@types/node": "^26.6.12",
+    "@types/react": "^19.3.4",
+    "@types/react-dom": "^19.3.0",
+    "tailwindcss": "^4.3.5",
+    "typescript": "^7.1.2"
+  }
+}

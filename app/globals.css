@@ -1,0 +1,39 @@
+@import "tailwindcss";
+
+@theme {
+  --color-leaf: #20b900;
+  --color-sun: #fbb925;
+  --color-deep: #10330d;
+  --color-ink: #1c211b;
+  --color-muted: #535c50;
+  --color-paper: #f3f5f0;
+  --color-line: #d8ddd2;
+  --font-sans: "Montserrat Variable", Arial, sans-serif;
+}
+
+html { scroll-padding-top: 6rem; }
+body { @apply bg-white font-sans text-ink antialiased; line-height: 1.7; }
+
+@layer components {
+  .wrap { @apply mx-auto w-full max-w-7xl px-5 sm:px-8; }
+  .band { @apply py-20 md:py-28; }
+  .h1 { @apply text-[2.35rem] font-extrabold sm:text-5xl lg:text-6xl; line-height: 1.08; letter-spacing: -0.025em; text-wrap: balance; }
+  .h2 { @apply text-3xl font-bold md:text-[2.6rem]; line-height: 1.15; letter-spacing: -0.02em; text-wrap: balance; }
+  .h3 { @apply text-xl font-bold md:text-2xl; line-height: 1.3; }
+  .lead { @apply text-lg text-muted md:text-xl; max-width: 38rem; }
+  .btn { @apply inline-flex min-h-12 items-center justify-center gap-2 border px-6 py-3 text-center font-semibold transition-colors; border-radius: 2px; }
+  .btn-primary { @apply border-leaf bg-leaf text-ink hover:border-sun hover:bg-sun; }
+  .btn-line { @apply border-ink hover:bg-ink hover:text-white; }
+  .link { @apply font-semibold underline decoration-leaf decoration-2 underline-offset-[6px] hover:decoration-sun; }
+  .control { @apply mt-2 block min-h-12 w-full border border-[#8c9486] bg-white px-3 py-3 font-normal; border-radius: 2px; }
+  .control[aria-invalid="true"] { @apply border-2 border-[#a12612]; }
+}
+
+:focus-visible { outline: 3px solid var(--color-ink); outline-offset: 3px; }
+.on-dark :focus-visible { outline-color: var(--color-sun); }
+
+@media (prefers-reduced-motion: no-preference) {
+  .enter { animation: enter 0.7s cubic-bezier(0.2, 0.7, 0.2, 1) both; }
+}
+@media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
+@keyframes enter { from { opacity: 0.15; translate: 0 18px; } to { opacity: 1; translate: 0 0; } }

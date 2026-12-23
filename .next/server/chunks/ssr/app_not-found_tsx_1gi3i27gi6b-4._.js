@@ -1,0 +1,3 @@
+module.exports=[66188,a=>{"use strict";var b=a.i(7997),c=a.i(95936);a.s(["default",0,function(){return(0,b.jsxs)("div",{className:"wrap band",children:[(0,b.jsx)("h1",{className:"h1",children:"Page not found"}),(0,b.jsx)("p",{className:"lead mt-6",children:"This address does not match a page on our site."}),(0,b.jsx)(c.default,{href:"/products",className:"btn btn-primary mt-8",children:"Browse products"})]})}])},2894,function(a){a.n(a.i(66188))}];
+
+//# sourceMappingURL=app_not-found_tsx_1gi3i27gi6b-4._.js.map
